@@ -1,0 +1,6 @@
+channel_targets:
+  - ramonaoptics main
+# Not ramonaoptics: our python builds there would hide conda-forge's, and this
+# noarch package is built with an older Python than the ones we build.
+channel_sources:
+  - conda-forge
