@@ -1,9 +1,10 @@
-conda_forge_output_validation: true
+conda_forge_output_validation: false
 conda_build:
   pkg_format: '2'
 github:
   branch_name: main
   tooling_branch_name: main
+  user_or_org: ramona-oss
 linter:
   skip:
     - hint_python_min
@@ -11,5 +12,6 @@ noarch_platforms:
 - linux_64
 - win_64
 provider:
-  linux_64: default
-  win_64: default
+  linux_64: github_actions
+  win_64: github_actions
+upload_on_branch: main
